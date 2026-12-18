@@ -57,7 +57,7 @@ function Safe({ puzzle, onDone }: { puzzle: Puzzle; onDone: (r: BlunderResult) =
 
   return (
     <div class="solver">
-      <div class="status solving">You ({me}) are thinking of playing <b>&nbsp;{uciToSan(puzzle.fen, candidate.uci)}&nbsp;</b>. Blunder check: is it safe?</div>
+      <div class="status solving"><span>You ({me}) are thinking of playing <b>{uciToSan(puzzle.fen, candidate.uci)}</b>. Blunder check: is it safe?</span></div>
       <Board
         fen={answer && candidate.bad ? after : puzzle.fen}
         orientation={me}
@@ -138,7 +138,7 @@ function Threat({ puzzle, onDone }: { puzzle: Puzzle; onDone: (r: BlunderResult)
   return (
     <div class="solver">
       <div class="status solving">
-        Your opponent just played {uciToSan(start, puzzle.moves[1])}. If you ignore it, what would {them} do? Play their move.
+        <span>Your opponent just played <b>{uciToSan(start, puzzle.moves[1])}</b>. If you ignore it, what would {them} do? Play their move.</span>
       </div>
       <Board
         fen={passed!}

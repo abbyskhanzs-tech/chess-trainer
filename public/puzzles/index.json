@@ -1,0 +1,104 @@
+{
+ "version": 1,
+ "builtAt": "2026-12-18T09:34:25.172Z",
+ "source": "Lichess puzzle database (CC0), https://database.lichess.org/#puzzles",
+ "bands": [
+  {
+   "file": "band-600.json",
+   "min": 600,
+   "max": 799,
+   "count": 4818
+  },
+  {
+   "file": "band-800.json",
+   "min": 800,
+   "max": 999,
+   "count": 5865
+  },
+  {
+   "file": "band-1000.json",
+   "min": 1000,
+   "max": 1199,
+   "count": 5739
+  },
+  {
+   "file": "band-1200.json",
+   "min": 1200,
+   "max": 1399,
+   "count": 5586
+  },
+  {
+   "file": "band-1400.json",
+   "min": 1400,
+   "max": 1599,
+   "count": 5522
+  },
+  {
+   "file": "band-1600.json",
+   "min": 1600,
+   "max": 1799,
+   "count": 5572
+  },
+  {
+   "file": "band-1800.json",
+   "min": 1800,
+   "max": 1999,
+   "count": 5407
+  },
+  {
+   "file": "band-2000.json",
+   "min": 2000,
+   "max": 2199,
+   "count": 5442
+  },
+  {
+   "file": "band-2200.json",
+   "min": 2200,
+   "max": 2399,
+   "count": 5144
+  },
+  {
+   "file": "band-2400.json",
+   "min": 2400,
+   "max": 2599,
+   "count": 4945
+  }
+ ],
+ "themes": {
+  "hangingPiece": 2668,
+  "middlegame": 21193,
+  "endgame": 29375,
+  "rookEndgame": 3312,
+  "fork": 5020,
+  "mateIn2": 6015,
+  "exposedKing": 3083,
+  "skewer": 2561,
+  "kingsideAttack": 4644,
+  "mateIn1": 4239,
+  "opening": 3472,
+  "discoveredAttack": 3219,
+  "sacrifice": 7198,
+  "quietMove": 3770,
+  "bishopEndgame": 2300,
+  "deflection": 3480,
+  "pin": 3798,
+  "smotheredMate": 1409,
+  "mateIn3": 3731,
+  "interference": 2001,
+  "defensiveMove": 4672,
+  "backRankMate": 2472,
+  "queenEndgame": 2267,
+  "advancedPawn": 6093,
+  "attraction": 3242,
+  "promotion": 2953,
+  "clearance": 2227,
+  "pawnEndgame": 3803,
+  "knightEndgame": 2226,
+  "trappedPiece": 2048,
+  "intermezzo": 2158,
+  "capturingDefender": 2006,
+  "doubleCheck": 2352,
+  "zugzwang": 2161,
+  "xRayAttack": 2098
+ }
+}

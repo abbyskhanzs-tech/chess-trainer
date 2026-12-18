@@ -28,4 +28,4 @@ it.skipIf(!hasPack)('puzzle packs are legal and mates are mates', () => {
     }
   }
   expect(checked).toBeGreaterThan(0);
-});
+}, 600_000);

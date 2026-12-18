@@ -36,11 +36,12 @@ npm run build      # static site in dist/
 ## Puzzle packs
 
 The tactics and blunder-check trainers use the [Lichess puzzle database](https://database.lichess.org/#puzzles) (CC0, public domain).
-The app ships a trimmed pack, built like this:
+The app ships a trimmed pack of 54,040 puzzles (about 7.5 MB, 10 rating bands), rebuilt like this:
 
 ```sh
 curl -LO https://database.lichess.org/lichess_db_puzzle.csv.zst
-npm run puzzles -- lichess_db_puzzle.csv.zst   # writes public/puzzles/
+zstd -d --long=31 lichess_db_puzzle.csv.zst     # or: pip install zstandard and decompress in Python
+npm run puzzles -- lichess_db_puzzle.csv        # writes public/puzzles/
 npm test                                         # checks every puzzle is legal and every mate is a mate
 ```
 

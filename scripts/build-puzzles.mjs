@@ -1,7 +1,8 @@
 // Builds the bundled puzzle packs from the Lichess puzzle database (CC0).
 //
 //   1. Download https://database.lichess.org/lichess_db_puzzle.csv.zst
-//   2. node scripts/build-puzzles.mjs path/to/lichess_db_puzzle.csv.zst
+//   2. zstd -d --long=31 lichess_db_puzzle.csv.zst   (Node's built-in zstd can't read it)
+//   3. node scripts/build-puzzles.mjs lichess_db_puzzle.csv
 //
 // Keeps well-tested puzzles only (low rating deviation, high popularity, many
 // plays), caps each theme per rating band so rare themes are still covered,
